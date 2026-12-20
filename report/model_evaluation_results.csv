@@ -1,0 +1,4 @@
+Model,Accuracy,Precision (Phishing),Recall (Phishing),F1-score (Phishing),Train Time (s)
+Random Forest,0.99743,0.998852,0.995125,0.996985,21.81
+Decision Tree,0.996899,0.998352,0.994379,0.996362,0.69
+Logistic Regression,0.995624,0.998447,0.991295,0.994858,0.87

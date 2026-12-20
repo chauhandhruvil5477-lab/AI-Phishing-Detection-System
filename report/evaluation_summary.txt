@@ -1,0 +1,32 @@
+AI-Based Phishing Detection System — Evaluation Summary
+============================================================
+Dataset: PhiUSIIL_Phishing_URL_Dataset.csv (read-only; original unchanged)
+Original rows: 235,795
+Duplicate URL rows removed: 425
+Conflicting-label rows removed: 0
+Unique URLs used: 235,370
+Train / Test split: 188,296 / 47,074 (80/20 stratified)
+Features used: 19 URL-only features
+Label mapping: 0 = Phishing (positive class), 1 = Legitimate
+
+Model Comparison:
+              Model  Accuracy  Precision (Phishing)  Recall (Phishing)  F1-score (Phishing)  Train Time (s)
+      Random Forest  0.997430              0.998852           0.995125             0.996985           21.81
+      Decision Tree  0.996899              0.998352           0.994379             0.996362            0.69
+Logistic Regression  0.995624              0.998447           0.991295             0.994858            0.87
+
+Best Model: Random Forest
+
+Classification Report (Best Model):
+                precision    recall  f1-score   support
+
+  Phishing (0)     0.9989    0.9951    0.9970     20104
+Legitimate (1)     0.9964    0.9991    0.9978     26970
+
+      accuracy                         0.9974     47074
+     macro avg     0.9976    0.9971    0.9974     47074
+  weighted avg     0.9974    0.9974    0.9974     47074
+
+Confusion Matrix (rows=Actual [0,1], cols=Predicted [0,1]):
+[[20006    98]
+ [   23 26947]]
