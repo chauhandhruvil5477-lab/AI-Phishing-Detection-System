@@ -1,22 +1,132 @@
-# AI-Based Phishing Detection System
+# 🛡️ AI-Based Phishing Detection System
 
-A beginner-friendly Machine Learning project to detect phishing URLs using Python, scikit-learn, and Streamlit.
+An Artificial Intelligence and Machine Learning-based web application that detects phishing URLs and classifies them as **Phishing** or **Legitimate** using a trained Random Forest model.
 
-## Folder Structure
+## 📌 Project Overview
 
-- `data/` — Phishing and legitimate URL datasets (e.g., CSV files)
-- `src/` — Python source code (data preprocessing, feature extraction, model training, prediction)
-- `models/` — Saved trained Machine Learning models (e.g., `.joblib` or `.pkl` files)
-- `app/` — Streamlit web interface files
-- `report/` — Project report, documentation, and evaluation charts
-- `requirements.txt` — List of Python libraries needed to run the project
+Phishing websites are commonly used to steal sensitive information such as passwords and banking details.
 
-## Development Roadmap
+This project uses Machine Learning techniques to analyze URL characteristics and identify potentially malicious URLs.
 
-1. **Step 1 (Done):** Set up basic project folder structure
-2. **Step 2:** Set up Python virtual environment and `requirements.txt`
-3. **Step 3:** Add or prepare a phishing URL dataset in `data/`
-4. **Step 4:** Build URL feature extraction and data preprocessing in `src/`
-5. **Step 5:** Train and evaluate the Machine Learning model, then save it in `models/`
-6. **Step 6:** Build the Streamlit web interface in `app/`
-7. **Step 7:** Test the full app and complete the project report in `report/`
+The application provides a simple and user-friendly interface built with Streamlit.
+
+## 🚀 Features
+
+- Detects phishing and legitimate URLs.
+- Uses a trained Random Forest classifier.
+- Extracts 19 URL-based features.
+- Provides instant prediction results.
+- Displays prediction confidence.
+- Simple Streamlit web interface.
+- Works offline without visiting submitted URLs.
+
+## 🛠️ Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Streamlit
+- Matplotlib
+- Joblib
+
+## 📂 Project Structure
+
+```text
+AI-Phishing-Detection-System/
+│
+├── app/
+│   └── app.py
+│
+├── data/
+│   └── PhiUSIIL_Phishing_URL_Dataset.csv
+│
+├── models/
+│   ├── best_model.joblib
+│   └── model_metadata.json
+│
+├── report/
+│   ├── AI_Phishing_Detection_Project_Report.pdf
+│   └── Evaluation Charts and Screenshots
+│
+├── src/
+│   ├── feature_extraction.py
+│   └── train_model.py
+│
+├── requirements.txt
+└── README.md
+```
+
+## 📊 Model Performance
+
+The Random Forest model achieved the following results on the held-out test dataset:
+
+| Metric | Result |
+|---|---:|
+| Accuracy | 99.74% |
+| Precision (Phishing) | 99.89% |
+| Recall (Phishing) | 99.51% |
+| F1-Score (Phishing) | 99.70% |
+
+*Note: These results are based on the selected dataset and test split. They do not guarantee the same performance on all real-world URLs.*
+
+## ⚙️ Installation and Usage
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/chauhandhruvil5477-lab/AI-Phishing-Detection-System.git
+```
+
+### 2. Open the Project Folder
+
+```bash
+cd AI-Phishing-Detection-System
+```
+
+### 3. Install Required Libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run the Streamlit Application
+
+```bash
+streamlit run app/app.py
+```
+
+### 5. Open the Application
+
+Open the local URL displayed in your terminal:
+
+```text
+http://localhost:8501
+```
+
+## 📸 Project Screenshots
+
+Application screenshots and model evaluation results are available in the `report/` folder.
+
+## 📄 Project Report
+
+The complete project report, including methodology, architecture, evaluation results, limitations, and screenshots, is available in:
+
+`report/AI_Phishing_Detection_Project_Report.pdf`
+
+## ⚠️ Limitations
+
+- Predictions depend on the dataset and extracted URL features.
+- The application does not visit or verify the actual website.
+- A prediction is not a guarantee that a website is safe or malicious.
+
+## 🎓 Academic Project
+
+**Project Name:** AI-Based Phishing Detection System  
+**Domain:** Artificial Intelligence and Machine Learning  
+**Application:** Cybersecurity  
+**Interface:** Streamlit
+
+---
+
+**Developed for academic learning and cybersecurity awareness.**
