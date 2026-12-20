@@ -127,6 +127,11 @@ The complete project report, including methodology, architecture, evaluation res
 **Application:** Cybersecurity  
 **Interface:** Streamlit
 
+## 🌐 Live Project Demo
+
+Try the application online:
+
+https://ai-phishing-detection-system-owwvqydmhf8axeotpvgswj.streamlit.app/
 ---
 
 **Developed for academic learning and cybersecurity awareness.**
